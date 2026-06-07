@@ -1,0 +1,11 @@
+node_modules/
+build/
+.env
+src/aws-exports.js
+src/aws-config.js
+amplify/
+.amplify/
+*.csv
+__pycache__/
+*.pyc
+.DS_Store
